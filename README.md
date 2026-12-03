@@ -1,4 +1,4 @@
-# √T|_o · M3dia Library for tools availables (updated daily)
+# √T|_o · M3dia Library for WiP/Released Tools and SWs (updated daily) and still Op3n$[]®c3
 
 <div align="center">
 
