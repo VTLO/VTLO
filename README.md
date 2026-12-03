@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/VTLO/VTLO_Eyes0fGod/main/assets/vtlo-eyesofgod-banner.gif" width="100%" alt="VTLO">
+<img src="https://raw.githubusercontent.com/VTLO/VTLO_Eyes0fGod/main/media/Classified/vtlo-eyesofgod-banner.gif" width="100%" alt="VTLO">
 
 # VTLO · Repositories
 
@@ -8,80 +8,85 @@
 
 ## [VTLO_Eyes0fGod](https://github.com/VTLO/VTLO_Eyes0fGod)
 
-<p align="center">
-<a href="https://github.com/VTLO/VTLO_Eyes0fGod/blob/main/media/VTLO_EyesOfGod_film.mp4"><img src="https://raw.githubusercontent.com/VTLO/VTLO_Eyes0fGod/main/media/film-preview.gif" width="48%" alt="VTLO_Eyes0fGod"></a>
-<a href="https://github.com/VTLO/VTLO_Eyes0fGod/blob/main/media/EyesOfGod_documentary.mp4"><img src="https://raw.githubusercontent.com/VTLO/VTLO_Eyes0fGod/main/media/documentary-preview.gif" width="48%" alt="VTLO_Eyes0fGod"></a>
-<a href="https://raw.githubusercontent.com/VTLO/VTLO_Eyes0fGod/main/assets/vtlo-rf-lab-band.gif"><img src="https://raw.githubusercontent.com/VTLO/VTLO_Eyes0fGod/main/assets/vtlo-rf-lab-band.gif" width="96%" alt="VTLO_Eyes0fGod"></a>
-</p>
+*Through-wall RF presence visualiser (Wi-Fi / Bluetooth)*  
+*Visualiseur RF de présence à travers les murs (Wi-Fi / Bluetooth)*
 
-## [vtlo-303](https://github.com/VTLO/vtlo-303)
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLO_Eyes0fGod/main/media/Classified/vtlo-eyesofgod-banner.gif" width="100%" alt="VTLO_Eyes0fGod"></p>
 
-<p align="center">
-<a href="https://github.com/VTLO/vtlo-303/blob/main/assets/guide.mp4"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/guide.webp" width="48%" alt="vtlo-303"></a>
-<a href="https://github.com/VTLO/vtlo-303/blob/main/assets/live-set.mp4"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/live-set.webp" width="48%" alt="vtlo-303"></a>
-<a href="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/tb303/04-block-diagram.png"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/tb303/04-block-diagram.png" width="48%" alt="vtlo-303"></a>
-<a href="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/screenshot.png"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/screenshot.png" width="48%" alt="vtlo-303"></a>
-</p>
+## [VTLoBibl3](https://github.com/VTLO/VTLoBibl3)
 
-## [VTLO_REcod3r](https://github.com/VTLO/VTLO_REcod3r)
+*Scalability reading list turned into a searchable base and an offline web app*  
+*La liste de lecture sur la scalabilité transformée en base interrogeable et appli web hors-ligne*
 
-<p align="center">
-<a href="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/demo.gif"><img src="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/demo.gif" width="96%" alt="VTLO_REcod3r"></a>
-<a href="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/app-2-rapport.png"><img src="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/app-2-rapport.png" width="31%" alt="VTLO_REcod3r"></a>
-<a href="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/app-4-conversion.png"><img src="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/app-4-conversion.png" width="31%" alt="VTLO_REcod3r"></a>
-<a href="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/app-5-livraison.png"><img src="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/app-5-livraison.png" width="31%" alt="VTLO_REcod3r"></a>
-</p>
-
-## [VTLO-visutool](https://github.com/VTLO/VTLO-visutool)
-
-<p align="center">
-<a href="https://github.com/VTLO/VTLO-visutool/blob/main/docs/VTLO-visutool-demo.mp4"><img src="https://raw.githubusercontent.com/VTLO/VTLO-visutool/main/docs/preview.png" width="96%" alt="VTLO-visutool"></a>
-</p>
-
-## [VTLo_unrestrict3d](https://github.com/VTLO/VTLo_unrestrict3d)
-
-<p align="center">
-<a href="https://raw.githubusercontent.com/VTLO/VTLo_unrestrict3d/main/docs/banner.gif"><img src="https://raw.githubusercontent.com/VTLO/VTLo_unrestrict3d/main/docs/banner.gif" width="96%" alt="VTLo_unrestrict3d"></a>
-</p>
-
-## [VTLOdr3m3r](https://github.com/VTLO/VTLOdr3m3r)
-
-<p align="center">
-<a href="https://raw.githubusercontent.com/VTLO/VTLOdr3m3r/main/assets/banner.gif"><img src="https://raw.githubusercontent.com/VTLO/VTLOdr3m3r/main/assets/banner.gif" width="96%" alt="VTLOdr3m3r"></a>
-</p>
-
-## [VTLOsint](https://github.com/VTLO/VTLOsint)
-
-<p align="center">
-<a href="https://raw.githubusercontent.com/VTLO/VTLOsint/main/docs/screenshots.png"><img src="https://raw.githubusercontent.com/VTLO/VTLOsint/main/docs/screenshots.png" width="96%" alt="VTLOsint"></a>
-<a href="https://raw.githubusercontent.com/VTLO/VTLOsint/main/mods/VTLOsint_mod/docs/screens/home.png"><img src="https://raw.githubusercontent.com/VTLO/VTLOsint/main/mods/VTLOsint_mod/docs/screens/home.png" width="31%" alt="VTLOsint"></a>
-<a href="https://raw.githubusercontent.com/VTLO/VTLOsint/main/mods/VTLOsint_mod/docs/screens/menu.png"><img src="https://raw.githubusercontent.com/VTLO/VTLOsint/main/mods/VTLOsint_mod/docs/screens/menu.png" width="31%" alt="VTLOsint"></a>
-<a href="https://raw.githubusercontent.com/VTLO/VTLOsint/main/mods/VTLOsint_mod/docs/screens/lab.png"><img src="https://raw.githubusercontent.com/VTLO/VTLOsint/main/mods/VTLOsint_mod/docs/screens/lab.png" width="31%" alt="VTLOsint"></a>
-</p>
-
-## [VTLOffmp3g](https://github.com/VTLO/VTLOffmp3g)
-
-<p align="center">
-<a href="https://raw.githubusercontent.com/VTLO/VTLOffmp3g/main/assets/banner.png"><img src="https://raw.githubusercontent.com/VTLO/VTLOffmp3g/main/assets/banner.png" width="96%" alt="VTLOffmp3g"></a>
-<a href="https://raw.githubusercontent.com/VTLO/VTLOffmp3g/main/assets/apercu.png"><img src="https://raw.githubusercontent.com/VTLO/VTLOffmp3g/main/assets/apercu.png" width="96%" alt="VTLOffmp3g"></a>
-</p>
-
-## [VTLOgenerat0r](https://github.com/VTLO/VTLOgenerat0r)
-
-<p align="center">
-<a href="https://raw.githubusercontent.com/VTLO/VTLOgenerat0r/main/assets/banner.svg"><img src="https://raw.githubusercontent.com/VTLO/VTLOgenerat0r/main/assets/banner.svg" width="96%" alt="VTLOgenerat0r"></a>
-<a href="https://raw.githubusercontent.com/VTLO/VTLOgenerat0r/main/assets/screenshot.png"><img src="https://raw.githubusercontent.com/VTLO/VTLOgenerat0r/main/assets/screenshot.png" width="48%" alt="VTLOgenerat0r"></a>
-</p>
-
-## [VTLOsh0d_](https://github.com/VTLO/VTLOsh0d_)
-
-<p align="center">
-<a href="https://raw.githubusercontent.com/VTLO/VTLOsh0d_/main/assets/banner.svg"><img src="https://raw.githubusercontent.com/VTLO/VTLOsh0d_/main/assets/banner.svg" width="96%" alt="VTLOsh0d_"></a>
-</p>
+<p align="center"><img src="banners/VTLoBibl3.svg" width="100%" alt="VTLoBibl3"></p>
 
 ## [VTLoutput_USB_HQ-Audio-Module](https://github.com/VTLO/VTLoutput_USB_HQ-Audio-Module)
 
-<p align="center">
-<a href="https://raw.githubusercontent.com/VTLO/VTLoutput_USB_HQ-Audio-Module/main/assets/banner.svg"><img src="https://raw.githubusercontent.com/VTLO/VTLoutput_USB_HQ-Audio-Module/main/assets/banner.svg" width="96%" alt="VTLoutput_USB_HQ-Audio-Module"></a>
-</p>
+*High-quality USB-C audio on rooted Android: Magisk module, app, Termux toolkit*  
+*Audio USB-C haute qualité sur Android rooté : module Magisk, appli, outils Termux*
+
+<p align="center"><img src="banners/VTLoutput_USB_HQ-Audio-Module.svg" width="100%" alt="VTLoutput_USB_HQ-Audio-Module"></p>
+
+## [vtlo-303](https://github.com/VTLO/vtlo-303)
+
+*Offline TB-303 studio: synths, drums, sampler, loop deck*  
+*Studio TB-303 hors ligne : synthés, boîtes à rythmes, sampler, deck de loops*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/loopz/banner.webp" width="100%" alt="vtlo-303"></p>
+
+## [VTLOffmp3g](https://github.com/VTLO/VTLOffmp3g)
+
+*FFmpeg without the command line: 84 automated runners (Android + PC)*  
+*FFmpeg sans ligne de commande : 84 runners automatisés (Android + PC)*
+
+<p align="center"><img src="banners/VTLOffmp3g.svg" width="100%" alt="VTLOffmp3g"></p>
+
+## [VTLO-visutool](https://github.com/VTLO/VTLO-visutool)
+
+*Clickable 3D view of skill pipelines for agy (Antigravity CLI) and Claude*  
+*Vue 3D cliquable des pipelines de skills pour agy (Antigravity CLI) et Claude*
+
+<p align="center"><img src="banners/VTLO-visutool.svg" width="100%" alt="VTLO-visutool"></p>
+
+## [VTLo_unrestrict3d](https://github.com/VTLO/VTLo_unrestrict3d)
+
+*Android app with Agent Skills and MCP tool calls*  
+*Appli Android avec Agent Skills et appels d'outils MCP*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLo_unrestrict3d/main/docs/banner.gif" width="100%" alt="VTLo_unrestrict3d"></p>
+
+## [VTLOsint](https://github.com/VTLO/VTLOsint)
+
+*OSINT toolkit: Android APK + universal web app*  
+*Boîte à outils OSINT : APK Android + appli web universelle*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLOsint/main/docs/banner.svg" width="100%" alt="VTLOsint"></p>
+
+## [VTLOsh0d_](https://github.com/VTLO/VTLOsh0d_)
+
+*Every Shodan query of the cheat-sheet, in an Android app and a web app*  
+*Toutes les requêtes Shodan du cheat-sheet, dans une app Android et une app web*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLOsh0d_/main/assets/banner.svg" width="100%" alt="VTLOsh0d_"></p>
+
+## [VTLOdr3m3r](https://github.com/VTLO/VTLOdr3m3r)
+
+*Operation Lightning GNSS report: Android APK + web*  
+*Rapport GNSS Operation Lightning : APK Android + web*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLOdr3m3r/main/assets/banner.gif" width="100%" alt="VTLOdr3m3r"></p>
+
+## [VTLOgenerat0r](https://github.com/VTLO/VTLOgenerat0r)
+
+*Targeted Google dorks, checked and chained (mobile and PC)*  
+*Dorks Google ciblés, vérifiés et enchaînés (mobile et PC)*
+
+<p align="center"><img src="banners/VTLOgenerat0r.svg" width="100%" alt="VTLOgenerat0r"></p>
+
+## [VTLO_REcod3r](https://github.com/VTLO/VTLO_REcod3r)
+
+*Token reducer: replaces with scripts what doesn't need AI*  
+*Réducteur de tokens : remplace par des scripts ce qui n'a pas besoin d'IA*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/demo.gif" width="100%" alt="VTLO_REcod3r"></p>
 
