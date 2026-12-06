@@ -69,6 +69,13 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLOsh0d_/main/assets/banner.svg" width="100%" alt="VTLOsh0d_"></p>
 
+## [Facteur](https://github.com/VTLO/Facteur)
+
+*Android HTTP client to test your own APIs, with a PoC scanner tab*  
+*Client HTTP Android pour tester ses propres API, avec un onglet scanner PoC*
+
+<p align="center"><img src="banners/Facteur.svg" width="100%" alt="Facteur"></p>
+
 ## [VTLOdr3m3r](https://github.com/VTLO/VTLOdr3m3r)
 
 *Operation Lightning GNSS report: Android APK + web*  
@@ -90,3 +97,65 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/demo.gif" width="100%" alt="VTLO_REcod3r"></p>
 
+## [VTLOBUSTER](https://github.com/VTLO/VTLOBUSTER)
+
+*Android directory/file brute-forcer inspired by gobuster (authorized testing only)*  
+*Brute-force de répertoires/fichiers sur Android inspiré de gobuster (tests autorisés uniquement)*
+
+<p align="center"><img src="banners/VTLOBUSTER.svg" width="100%" alt="VTLOBUSTER"></p>
+
+## [lumelia-mobile-app](https://github.com/VTLO/lumelia-mobile-app)
+
+*Maison Lumélia mobile shop app (iOS + Android), Shopify sync, offline-first*  
+*Appli mobile boutique Maison Lumélia (iOS + Android), synchro Shopify, hors-ligne*
+
+<p align="center"><img src="banners/lumelia-mobile-app.svg" width="100%" alt="lumelia-mobile-app"></p>
+
+## [Sentinel-Hub](https://github.com/VTLO/Sentinel-Hub)
+
+*Centralised security monitoring platform: dashboard, API gateway, analysis engine*  
+*Plateforme centralisée de surveillance de sécurité : dashboard, passerelle API, moteur d'analyse*
+
+<p align="center"><img src="banners/Sentinel-Hub.svg" width="100%" alt="Sentinel-Hub"></p>
+
+## [diflicios](https://github.com/VTLO/diflicios)
+
+*Lumélia ERP: offline-first mobile app to run a jewelry shop*  
+*Lumélia ERP : appli mobile hors-ligne pour gérer une boutique de bijoux*
+
+<p align="center"><img src="banners/diflicios.svg" width="100%" alt="diflicios"></p>
+
+## [DorkGenerator](https://github.com/VTLO/DorkGenerator)
+
+*Android app to build, manage and run advanced search dorks*  
+*Appli Android pour créer, gérer et lancer des dorks de recherche avancés*
+
+<p align="center"><img src="banners/DorkGenerator.svg" width="100%" alt="DorkGenerator"></p>
+
+## [FACTURrrr](https://github.com/VTLO/FACTURrrr)
+
+*Factur-X invoice generator for French auto-entrepreneurs*  
+*Générateur de factures Factur-X pour auto-entrepreneurs*
+
+<p align="center"><img src="banners/FACTURrrr.svg" width="100%" alt="FACTURrrr"></p>
+
+## [lumelia](https://github.com/VTLO/lumelia)
+
+*Maison Lumélia web storefront: waterproof 316L steel jewelry*  
+*Vitrine web Maison Lumélia : bijoux waterproof en acier 316L*
+
+<p align="center"><img src="banners/lumelia.svg" width="100%" alt="lumelia"></p>
+
+## [Grmi2](https://github.com/VTLO/Grmi2)
+
+*CyberGuard Diagnostic: cyber score and personalised action plan*  
+*CyberGuard Diagnostic : score cyber et plan d'action personnalisé*
+
+<p align="center"><img src="banners/Grmi2.svg" width="100%" alt="Grmi2"></p>
+
+## [DorkGenerator2](https://github.com/VTLO/DorkGenerator2)
+
+*Android dork generator (alternate build)*  
+*Générateur de dorks Android (variante)*
+
+<p align="center"><img src="banners/DorkGenerator2.svg" width="100%" alt="DorkGenerator2"></p>
