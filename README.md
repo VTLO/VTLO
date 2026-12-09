@@ -2,10 +2,6 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/VTLO/VTLO_Eyes0fGod/main/media/Classified/vtlo-eyesofgod-banner.gif" width="100%" alt="VTLO">
-
-</div>
-
 ## [VTLO_Eyes0fGod](https://github.com/VTLO/VTLO_Eyes0fGod)
 
 *Through-wall RF presence visualiser (Wi-Fi / Bluetooth)*  
