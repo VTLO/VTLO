@@ -2,6 +2,76 @@
 
 <div align="center">
 
+## [w3bch3ck](https://github.com/VTLO/w3bch3ck)
+
+*New repository*  
+*Nouveau dépôt*
+
+<p align="center"><img src="banners/w3bch3ck.svg" width="100%" alt="w3bch3ck"></p>
+
+## [VTLO_REcod3r](https://github.com/VTLO/VTLO_REcod3r)
+
+*Token reducer: replaces with scripts what doesn't need AI*  
+*Réducteur de tokens : remplace par des scripts ce qui n'a pas besoin d'IA*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/hero.svg" width="100%" alt="VTLO_REcod3r"></p>
+
+## [vtlo-303](https://github.com/VTLO/vtlo-303)
+
+*Offline TB-303 studio: synths, drums, sampler, loop deck*  
+*Studio TB-303 hors ligne : synthés, boîtes à rythmes, sampler, deck de loops*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/loopz/banner.webp" width="100%" alt="vtlo-303"></p>
+
+## [VTLo_unrestrict3d](https://github.com/VTLO/VTLo_unrestrict3d)
+
+*Two Android builds of the same idea: a private chat on your phone*  
+*Deux builds Android de la même idée : un chat privé sur votre téléphone*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLo_unrestrict3d/main/docs/banner.gif" width="100%" alt="VTLo_unrestrict3d"></p>
+
+## [VTLoutput_USB_HQ-Audio-Module](https://github.com/VTLO/VTLoutput_USB_HQ-Audio-Module)
+
+*High-quality USB-C audio on rooted Android: Magisk module, app, Termux toolkit*  
+*Audio USB-C haute qualité sur Android rooté : module Magisk, appli, outils Termux*
+
+<p align="center"><img src="banners/VTLoutput_USB_HQ-Audio-Module.svg" width="100%" alt="VTLoutput_USB_HQ-Audio-Module"></p>
+
+## [VTLOlit3r](https://github.com/VTLO/VTLOlit3r)
+
+*One skill, a single SKILL.md, ready for Google AI Edge Gallery*  
+*Une skill, un seul SKILL.md, prête pour Google AI Edge Gallery*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLOlit3r/main/docs/banner.svg" width="100%" alt="VTLOlit3r"></p>
+
+## [FACTURrrr](https://github.com/VTLO/FACTURrrr)
+
+*Factur-X invoice generator for French auto-entrepreneurs*  
+*Générateur de factures Factur-X pour auto-entrepreneurs*
+
+<p align="center"><img src="banners/FACTURrrr.svg" width="100%" alt="FACTURrrr"></p>
+
+## [VTLOBUSTER](https://github.com/VTLO/VTLOBUSTER)
+
+*Android directory/file brute-forcer inspired by gobuster (authorized testing only)*  
+*Brute-force de répertoires/fichiers sur Android inspiré de gobuster (tests autorisés uniquement)*
+
+<p align="center"><img src="banners/VTLOBUSTER.svg" width="100%" alt="VTLOBUSTER"></p>
+
+## [Facteur](https://github.com/VTLO/Facteur)
+
+*Android HTTP client to test your own APIs, with a PoC scanner tab*  
+*Client HTTP Android pour tester ses propres API, avec un onglet scanner PoC*
+
+<p align="center"><img src="banners/Facteur.svg" width="100%" alt="Facteur"></p>
+
+## [VTLOffmp3g](https://github.com/VTLO/VTLOffmp3g)
+
+*FFmpeg without the command line: 84 automated runners (Android + PC)*  
+*FFmpeg sans ligne de commande : 84 runners automatisés (Android + PC)*
+
+<p align="center"><img src="banners/VTLOffmp3g.svg" width="100%" alt="VTLOffmp3g"></p>
+
 ## [VTLO_Eyes0fGod](https://github.com/VTLO/VTLO_Eyes0fGod)
 
 *Radio Toolkit RF presence visualiser (Wi-Fi / Bluetooth)*  
@@ -15,40 +85,12 @@
 
 <p align="center"><img src="banners/VTLoBibl3.svg" width="100%" alt="VTLoBibl3"></p>
 
-## [VTLoutput_USB_HQ-Audio-Module](https://github.com/VTLO/VTLoutput_USB_HQ-Audio-Module)
-
-*High-quality USB-C audio on rooted Android: Magisk module, app, Termux toolkit*  
-*Audio USB-C haute qualité sur Android rooté : module Magisk, appli, outils Termux*
-
-<p align="center"><img src="banners/VTLoutput_USB_HQ-Audio-Module.svg" width="100%" alt="VTLoutput_USB_HQ-Audio-Module"></p>
-
-## [vtlo-303](https://github.com/VTLO/vtlo-303)
-
-*Offline TB-303 studio: synths, drums, sampler, loop deck*  
-*Studio TB-303 hors ligne : synthés, boîtes à rythmes, sampler, deck de loops*
-
-<p align="center"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/loopz/banner.webp" width="100%" alt="vtlo-303"></p>
-
-## [VTLOffmp3g](https://github.com/VTLO/VTLOffmp3g)
-
-*FFmpeg without the command line: 84 automated runners (Android + PC)*  
-*FFmpeg sans ligne de commande : 84 runners automatisés (Android + PC)*
-
-<p align="center"><img src="banners/VTLOffmp3g.svg" width="100%" alt="VTLOffmp3g"></p>
-
 ## [VTLO-visutool](https://github.com/VTLO/VTLO-visutool)
 
 *Clickable 3D view of skill pipelines for agy (Antigravity CLI) and Claude*  
 *Vue 3D cliquable des pipelines de skills pour agy (Antigravity CLI) et Claude*
 
 <p align="center"><img src="banners/VTLO-visutool.svg" width="100%" alt="VTLO-visutool"></p>
-
-## [VTLo_unrestrict3d](https://github.com/VTLO/VTLo_unrestrict3d)
-
-*Android app with Agent Skills and MCP tool calls*  
-*Appli Android avec Agent Skills et appels d'outils MCP*
-
-<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLo_unrestrict3d/main/docs/banner.gif" width="100%" alt="VTLo_unrestrict3d"></p>
 
 ## [VTLOsint](https://github.com/VTLO/VTLOsint)
 
@@ -64,13 +106,6 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLOsh0d_/main/assets/banner.svg" width="100%" alt="VTLOsh0d_"></p>
 
-## [Facteur](https://github.com/VTLO/Facteur)
-
-*Android HTTP client to test your own APIs, with a PoC scanner tab*  
-*Client HTTP Android pour tester ses propres API, avec un onglet scanner PoC*
-
-<p align="center"><img src="banners/Facteur.svg" width="100%" alt="Facteur"></p>
-
 ## [VTLOdr3m3r](https://github.com/VTLO/VTLOdr3m3r)
 
 *Operation Lightning GNSS report: Android APK + web*  
@@ -85,72 +120,3 @@
 
 <p align="center"><img src="banners/VTLOgenerat0r.svg" width="100%" alt="VTLOgenerat0r"></p>
 
-## [VTLO_REcod3r](https://github.com/VTLO/VTLO_REcod3r)
-
-*Token reducer: replaces with scripts what doesn't need AI*  
-*Réducteur de tokens : remplace par des scripts ce qui n'a pas besoin d'IA*
-
-<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/demo.gif" width="100%" alt="VTLO_REcod3r"></p>
-
-## [VTLOBUSTER](https://github.com/VTLO/VTLOBUSTER)
-
-*Android directory/file brute-forcer inspired by gobuster (authorized testing only)*  
-*Brute-force de répertoires/fichiers sur Android inspiré de gobuster (tests autorisés uniquement)*
-
-<p align="center"><img src="banners/VTLOBUSTER.svg" width="100%" alt="VTLOBUSTER"></p>
-
-## [lumelia-mobile-app](https://github.com/VTLO/lumelia-mobile-app)
-
-*Maison Lumélia mobile shop app (iOS + Android), Shopify sync, offline-first*  
-*Appli mobile boutique Maison Lumélia (iOS + Android), synchro Shopify, hors-ligne*
-
-<p align="center"><img src="banners/lumelia-mobile-app.svg" width="100%" alt="lumelia-mobile-app"></p>
-
-## [Sentinel-Hub](https://github.com/VTLO/Sentinel-Hub)
-
-*Centralised security monitoring platform: dashboard, API gateway, analysis engine*  
-*Plateforme centralisée de surveillance de sécurité : dashboard, passerelle API, moteur d'analyse*
-
-<p align="center"><img src="banners/Sentinel-Hub.svg" width="100%" alt="Sentinel-Hub"></p>
-
-## [diflicios](https://github.com/VTLO/diflicios)
-
-*Lumélia ERP: offline-first mobile app to run a jewelry shop*  
-*Lumélia ERP : appli mobile hors-ligne pour gérer une boutique de bijoux*
-
-<p align="center"><img src="banners/diflicios.svg" width="100%" alt="diflicios"></p>
-
-## [DorkGenerator](https://github.com/VTLO/DorkGenerator)
-
-*Android app to build, manage and run advanced search dorks*  
-*Appli Android pour créer, gérer et lancer des dorks de recherche avancés*
-
-<p align="center"><img src="banners/DorkGenerator.svg" width="100%" alt="DorkGenerator"></p>
-
-## [FACTURrrr](https://github.com/VTLO/FACTURrrr)
-
-*Factur-X invoice generator for French auto-entrepreneurs*  
-*Générateur de factures Factur-X pour auto-entrepreneurs*
-
-<p align="center"><img src="banners/FACTURrrr.svg" width="100%" alt="FACTURrrr"></p>
-
-## [lumelia](https://github.com/VTLO/lumelia)
-
-*Maison Lumélia web storefront: waterproof 316L steel jewelry*  
-*Vitrine web Maison Lumélia : bijoux waterproof en acier 316L*
-
-<p align="center"><img src="banners/lumelia.svg" width="100%" alt="lumelia"></p>
-
-## [Grmi2](https://github.com/VTLO/Grmi2)
-
-*CyberGuard Diagnostic: cyber score and personalised action plan*  
-*CyberGuard Diagnostic : score cyber et plan d'action personnalisé*
-
-<p align="center"><img src="banners/Grmi2.svg" width="100%" alt="Grmi2"></p>
-
-## [DorkGenerator2](https://github.com/VTLO/DorkGenerator2)
-
-*Android dork generator (alternate build)*  
-*Générateur de dorks Android (variante)*
-
-<p align="center"><img src="banners/DorkGenerator2.svg" width="100%" alt="DorkGenerator2"></p>
