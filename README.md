@@ -6,13 +6,13 @@
 
 *Detect the unseen. One scan reveals what any website exposes.*
 
-<p align="center"><img src="banners/w3bch3ck.svg" width="100%" alt="w3bch3ck"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/w3bch3ck/main/.github/banner.svg" width="100%" alt="w3bch3ck"></p>
 
 ## [Toolkit_W3B1](https://github.com/VTLO/Toolkit_W3B1)
 
 *One universal Android + web app with every function of five VTLO projects*
 
-<p align="center"><img src="banners/Toolkit_W3B1.svg" width="100%" alt="Toolkit_W3B1"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/Toolkit_W3B1/main/assets/banner.svg" width="100%" alt="Toolkit_W3B1"></p>
 
 ## [VTLo_unrestrict3d](https://github.com/VTLO/VTLo_unrestrict3d)
 
@@ -36,7 +36,7 @@
 
 *High-quality USB-C audio on rooted Android: Magisk module, app, Termux toolkit*
 
-<p align="center"><img src="banners/VTLoutput_USB_HQ-Audio-Module.svg" width="100%" alt="VTLoutput_USB_HQ-Audio-Module"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLoutput_USB_HQ-Audio-Module/main/assets/banner.svg" width="100%" alt="VTLoutput_USB_HQ-Audio-Module"></p>
 
 ## [VTLOlit3r](https://github.com/VTLO/VTLOlit3r)
 
@@ -48,13 +48,13 @@
 
 *Android directory/file brute-forcer inspired by gobuster (authorized testing only)*
 
-<p align="center"><img src="banners/VTLOBUSTER.svg" width="100%" alt="VTLOBUSTER"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLOBUSTER/main/docs/banner.svg" width="100%" alt="VTLOBUSTER"></p>
 
 ## [VTLOffmp3g](https://github.com/VTLO/VTLOffmp3g)
 
 *FFmpeg without the command line: 84 automated runners (Android + PC)*
 
-<p align="center"><img src="banners/VTLOffmp3g.svg" width="100%" alt="VTLOffmp3g"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLOffmp3g/main/assets/banner.png" width="100%" alt="VTLOffmp3g"></p>
 
 ## [VTLO_Eyes0fGod](https://github.com/VTLO/VTLO_Eyes0fGod)
 
@@ -96,7 +96,7 @@
 
 *Targeted Google dorks, checked and chained (mobile and PC)*
 
-<p align="center"><img src="banners/VTLOgenerat0r.svg" width="100%" alt="VTLOgenerat0r"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLOgenerat0r/main/assets/banner.svg" width="100%" alt="VTLOgenerat0r"></p>
 
 ## [FACTURrrr](https://github.com/VTLO/FACTURrrr)
 
