@@ -8,11 +8,17 @@
 
 <p align="center"><img src="banners/w3bch3ck.svg" width="100%" alt="w3bch3ck"></p>
 
-## [∇TLO_REcod3r](https://github.com/VTLO/VTLO_REcod3r)
+## [Toolkit_W3B1](https://github.com/VTLO/Toolkit_W3B1)
 
-*Token reducer: replaces with scripts what doesn't need AI*
+*One universal Android + web app with every function of five VTLO projects*
 
-<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/hero.svg" width="100%" alt="VTLO_REcod3r"></p>
+<p align="center"><img src="banners/Toolkit_W3B1.svg" width="100%" alt="Toolkit_W3B1"></p>
+
+## [VTLo_unrestrict3d](https://github.com/VTLO/VTLo_unrestrict3d)
+
+*Two Android builds of the same idea: a private chat on your phone*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLo_unrestrict3d/main/docs/banner.gif" width="100%" alt="VTLo_unrestrict3d"></p>
 
 ## [vtlo-303](https://github.com/VTLO/vtlo-303)
 
@@ -20,11 +26,11 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/loopz/banner.webp" width="100%" alt="vtlo-303"></p>
 
-## [VTLo_unrestrict3d](https://github.com/VTLO/VTLo_unrestrict3d)
+## [∇TLO_REcod3r](https://github.com/VTLO/VTLO_REcod3r)
 
-*Two Android builds of the same idea: a private chat on your phone*
+*Token reducer: replaces with scripts what doesn't need AI*
 
-<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLo_unrestrict3d/main/docs/banner.gif" width="100%" alt="VTLo_unrestrict3d"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLO_REcod3r/main/docs/img/hero.svg" width="100%" alt="VTLO_REcod3r"></p>
 
 ## [VTLoutput_USB_HQ-Audio-Module](https://github.com/VTLO/VTLoutput_USB_HQ-Audio-Module)
 
