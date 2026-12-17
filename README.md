@@ -4,11 +4,11 @@
 
 ## [w3bch3ck](https://github.com/VTLO/w3bch3ck)
 
-*New repository*
+*Detect the unseen. One scan reveals what any website exposes.*
 
 <p align="center"><img src="banners/w3bch3ck.svg" width="100%" alt="w3bch3ck"></p>
 
-## [VTLO_REcod3r](https://github.com/VTLO/VTLO_REcod3r)
+## [∇TLO_REcod3r](https://github.com/VTLO/VTLO_REcod3r)
 
 *Token reducer: replaces with scripts what doesn't need AI*
 
@@ -38,23 +38,11 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLOlit3r/main/docs/banner.svg" width="100%" alt="VTLOlit3r"></p>
 
-## [FACTURrrr](https://github.com/VTLO/FACTURrrr)
-
-*Factur-X invoice generator for French auto-entrepreneurs*
-
-<p align="center"><img src="banners/FACTURrrr.svg" width="100%" alt="FACTURrrr"></p>
-
 ## [VTLOBUSTER](https://github.com/VTLO/VTLOBUSTER)
 
 *Android directory/file brute-forcer inspired by gobuster (authorized testing only)*
 
 <p align="center"><img src="banners/VTLOBUSTER.svg" width="100%" alt="VTLOBUSTER"></p>
-
-## [Facteur](https://github.com/VTLO/Facteur)
-
-*Android HTTP client to test your own APIs, with a PoC scanner tab*
-
-<p align="center"><img src="banners/Facteur.svg" width="100%" alt="Facteur"></p>
 
 ## [VTLOffmp3g](https://github.com/VTLO/VTLOffmp3g)
 
@@ -103,4 +91,16 @@
 *Targeted Google dorks, checked and chained (mobile and PC)*
 
 <p align="center"><img src="banners/VTLOgenerat0r.svg" width="100%" alt="VTLOgenerat0r"></p>
+
+## [FACTURrrr](https://github.com/VTLO/FACTURrrr)
+
+*Factur-X invoice generator for French auto-entrepreneurs*
+
+<p align="center"><img src="banners/FACTURrrr.svg" width="100%" alt="FACTURrrr"></p>
+
+## [Facteur](https://github.com/VTLO/Facteur)
+
+*Android HTTP client to test your own APIs, with a PoC scanner tab*
+
+<p align="center"><img src="banners/Facteur.svg" width="100%" alt="Facteur"></p>
 
