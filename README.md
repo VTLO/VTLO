@@ -6,7 +6,7 @@
 
 ## [Toolkit_W3B1](https://github.com/VTLO/Toolkit_W3B1)
 
-*One universal Android + web app with every function of five VTLO projects*
+*W3b Expert Toolkit for methodical worldwide researching sessions*
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/Toolkit_W3B1/main/assets/banner.svg" width="100%" alt="Toolkit_W3B1"></p>
 
@@ -18,7 +18,7 @@
 
 ## [VTLo_unrestrict3d](https://github.com/VTLO/VTLo_unrestrict3d)
 
-*Two Android builds of the same idea: a private chat on your phone*
+*Lite/Easy/Local purposal usage without compromising tools or online APi callS when it's needded*
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLo_unrestrict3d/main/docs/banner.gif" width="100%" alt="VTLo_unrestrict3d"></p>
 
