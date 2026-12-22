@@ -12,11 +12,29 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/Toolkit_W3B1/main/assets/ext-banner.svg" width="100%" alt="✓T+|ext"></p>
 
-## [w3bch3ck](https://github.com/VTLO/w3bch3ck)
+## [Had3r](https://github.com/VTLO/Had3r)
 
-*Detect the unseen. One scan reveals what any website exposes.*
+*Offline 3D head studio: generate a face, pose it, animate it, export it*
 
-<p align="center"><img src="https://raw.githubusercontent.com/VTLO/w3bch3ck/main/.github/banner.svg" width="100%" alt="w3bch3ck"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/Had3r/main/assets/banner.webp" width="100%" alt="Had3r"></p>
+
+## [Lit3VT_MagentaRT](https://github.com/VTLO/Lit3VT_MagentaRT)
+
+*Magenta RealTime 2 small, fully local on Android: text-prompt pads, no server*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/Lit3VT_MagentaRT/main/docs/banner.svg" width="100%" alt="Lit3VT_MagentaRT"></p>
+
+## [vtlo-303](https://github.com/VTLO/vtlo-303)
+
+*Offline TB-303 studio: synths, drums, sampler, loop deck*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/loopz/banner.webp" width="100%" alt="vtlo-303"></p>
+
+## [AdsAuto_runner](https://github.com/VTLO/AdsAuto_runner)
+
+*64 ads and marketing automation scripts in one offline app*
+
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/AdsAuto_runner/main/assets/banner.svg" width="100%" alt="AdsAuto_runner"></p>
 
 ## [VTLo_unrestrict3d](https://github.com/VTLO/VTLo_unrestrict3d)
 
@@ -24,11 +42,11 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/VTLo_unrestrict3d/main/docs/banner.gif" width="100%" alt="VTLo_unrestrict3d"></p>
 
-## [vtlo-303](https://github.com/VTLO/vtlo-303)
+## [w3bch3ck](https://github.com/VTLO/w3bch3ck)
 
-*Offline TB-303 studio: synths, drums, sampler, loop deck*
+*Detect the unseen. One scan reveals what any website exposes.*
 
-<p align="center"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/loopz/banner.webp" width="100%" alt="vtlo-303"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/w3bch3ck/main/.github/banner.svg" width="100%" alt="w3bch3ck"></p>
 
 ## [∇TLO_REcod3r](https://github.com/VTLO/VTLO_REcod3r)
 
