@@ -10,6 +10,8 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/Toolkit_W3B1/main/assets/banner.svg" width="100%" alt="Toolkit_W3B1"></p>
 
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/Toolkit_W3B1/main/assets/ext-banner.svg" width="100%" alt="✓T+|ext"></p>
+
 ## [w3bch3ck](https://github.com/VTLO/w3bch3ck)
 
 *Detect the unseen. One scan reveals what any website exposes.*
