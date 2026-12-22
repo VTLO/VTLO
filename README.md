@@ -11,6 +11,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/Toolkit_W3B1/main/assets/banner.svg" width="100%" alt="Toolkit_W3B1"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/Toolkit_W3B1/main/assets/ext-banner.svg" width="100%" alt="✓T+|ext"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/Toolkit_W3B1/main/assets/flow-banner.svg" width="100%" alt="Full pipeline"></p>
 
 ## [H3ad3r](https://github.com/VTLO/Had3r)
 
