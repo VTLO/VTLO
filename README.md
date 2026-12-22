@@ -29,7 +29,7 @@
 
 *Offline TB-303 studio: synths, drums, sampler, loop deck*
 
-<p align="center"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/loopz/banner.webp" width="100%" alt="vtlo-303"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/vtlo-303/main/assets/banner.svg" width="100%" alt="vtlo-303"></p>
 
 ## [AdsAuto_runner](https://github.com/VTLO/AdsAuto_runner)
 
