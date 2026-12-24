@@ -19,11 +19,11 @@
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/Toolkit_W3B1/main/assets/ext-banner.svg" width="100%" alt="✓T+|ext"></p>
 <p align="center"><img src="https://raw.githubusercontent.com/VTLO/Toolkit_W3B1/main/assets/flow-banner.svg" width="100%" alt="Full pipeline"></p>
 
-## [H3ad3r](https://github.com/VTLO/Had3r)
+## [FaceBuild3r](https://github.com/VTLO/Had3r)
 
-*Offline 3D head studio: generate a face, pose it, animate it, export it*
+*Offline 3D head studio: your face from a selfie, hair, expressions, animation, export*
 
-<p align="center"><img src="https://raw.githubusercontent.com/VTLO/Had3r/main/assets/banner.webp" width="100%" alt="H3ad3r"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VTLO/Had3r/main/assets/banner.webp" width="100%" alt="FaceBuild3r"></p>
 
 ## [Lit3VT_MagentaRT](https://github.com/VTLO/Lit3VT_MagentaRT)
 
