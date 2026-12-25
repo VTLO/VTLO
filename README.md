@@ -1,6 +1,7 @@
 <p align="center"><img src="banners/profile-top.svg" width="100%" alt="∇TLO"></p>
 
-# √T|_o · M3dia Library for WiP/Released Tools and SWs (updated daily) and still Op3n$[]®c3
+# 
+WiP/Released Tools - Op3n$[]®c3
 
 Newest first. Open `index.html` for the filterable list with banners that play on hover.
 
